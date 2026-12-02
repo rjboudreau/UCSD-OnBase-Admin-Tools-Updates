@@ -1,9 +1,9 @@
 {
-    "version":  "0.4.2",
-    "fileName":  "UCSD-OnBase-Admin-Tools-v0.4.2-win-x64.zip",
-    "url":  "https://github.com/rjboudreau/UCSD-OnBase-Admin-Tools-Updates/releases/download/v0.4.2/UCSD-OnBase-Admin-Tools-v0.4.2-win-x64.zip",
-    "sizeBytes":  90123765,
-    "sha256":  "B55D66FEE413D78BA61B3E9913BB4301D538BC3CC92FD9707318A9BC208469A3",
-    "releasedUtc":  "2026-12-02T17:46:17.2668246Z",
-    "notes":  "# Version 0.4.2\n\nAD Groups is easier to work with when you are changing several memberships at\nonce.\n\nThe box on the left of the people pane is now labeled \"Filter people already\nadded\", with a tooltip that says it does not search AD. It only narrows the\nworking set; Add people is still how you bring someone new in.\n\nThe groups pane has a new Add groups button that takes a pasted list. Put one\ngroup per line (commas and semicolons also separate entries), match them\nagainst the loaded OnBase catalog, uncheck anything you do not want, and add\nthe rest to the selection in one step. Names are matched exactly and\ncase-insensitively, the OB_ prefix is optional, and names that do not match\nstay visible so you can fix the list. Nothing is written to AD until you\nreview and apply the staged changes, exactly as before.\n\nChecked groups now stay checked while you search and filter the catalog. A\nrunning \"N of M groups selected\" line under the groups header shows the total\nacross all groups, so a group that the current search hides is still counted\nand still part of the next Add or Remove action.\n"
+    "version":  "0.4.3",
+    "fileName":  "UCSD-OnBase-Admin-Tools-v0.4.3-win-x64.zip",
+    "url":  "https://github.com/rjboudreau/UCSD-OnBase-Admin-Tools-Updates/releases/download/v0.4.3/UCSD-OnBase-Admin-Tools-v0.4.3-win-x64.zip",
+    "sizeBytes":  90132638,
+    "sha256":  "5638BE224C4E2C62ADE92355C2F11829869238C18EE0222B7F395B48FE54F1F0",
+    "releasedUtc":  "2026-12-02T18:04:32.1790279Z",
+    "notes":  "# Version 0.4.3\n\nGuided tours can now be started from inside each tool, and they no longer send\nyou back to the hub when you are already where the tour is going.\n\nEach module has a Guided tour button next to its main actions: AD Groups has\none in the banner, DIP Imports has one in the DIP Projects header, and the API\nExplorer has one in the project dashboard quick actions. Starting a tour while\nthat tool is open begins on the tool\u0027s screen; starting from Settings or the\nhub still walks through the hub card first.\n\nThe AD Groups tour also gained an Add people step. It opens the people picker\nso the Find one and Paste a list flows are part of the walkthrough, then\ncontinues when you close the dialog.\n"
 }
