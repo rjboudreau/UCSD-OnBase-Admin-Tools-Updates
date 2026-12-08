@@ -1,9 +1,9 @@
 {
-    "version":  "0.4.3",
-    "fileName":  "UCSD-OnBase-Admin-Tools-v0.4.3-win-x64.zip",
-    "url":  "https://github.com/rjboudreau/UCSD-OnBase-Admin-Tools-Updates/releases/download/v0.4.3/UCSD-OnBase-Admin-Tools-v0.4.3-win-x64.zip",
-    "sizeBytes":  90132638,
-    "sha256":  "5638BE224C4E2C62ADE92355C2F11829869238C18EE0222B7F395B48FE54F1F0",
-    "releasedUtc":  "2026-12-02T18:04:32.1790279Z",
-    "notes":  "# Version 0.4.3\n\nGuided tours can now be started from inside each tool, and they no longer send\nyou back to the hub when you are already where the tour is going.\n\nEach module has a Guided tour button next to its main actions: AD Groups has\none in the banner, DIP Imports has one in the DIP Projects header, and the API\nExplorer has one in the project dashboard quick actions. Starting a tour while\nthat tool is open begins on the tool\u0027s screen; starting from Settings or the\nhub still walks through the hub card first.\n\nThe AD Groups tour also gained an Add people step. It opens the people picker\nso the Find one and Paste a list flows are part of the walkthrough, then\ncontinues when you close the dialog.\n"
+    "version":  "0.4.4",
+    "fileName":  "UCSD-OnBase-Admin-Tools-v0.4.4-win-x64.zip",
+    "url":  "https://github.com/rjboudreau/UCSD-OnBase-Admin-Tools-Updates/releases/download/v0.4.4/UCSD-OnBase-Admin-Tools-v0.4.4-win-x64.zip",
+    "sizeBytes":  90134637,
+    "sha256":  "B977ABAA30E9E4797DDFA27E5323803B946483B6B6E7AA689D319231751469FA",
+    "releasedUtc":  "2026-12-08T21:47:11.6847479Z",
+    "notes":  "# Version 0.4.4\n\nThe AI generator now asks for the keyword type instead of assuming one, and\nDIP Imports asks for Outlook access before it needs it.\n\nThe Describe what you need box in the API Explorer used to lean on the\nexamples in the generation prompt, and those examples carried a keyword type\nid for PID. The model copied it and asked only one of the two clarifying\nquestions. Every example now leaves the keyword type blank, the instructions\nsay a keyword type is configuration unless you named one, and a test keeps\nliteral keyword ids out of the prompt. You get both questions again: which\ndocument types, and which keyword type the value belongs to.\n\nLong prompts also stay inside the prompt box now. The text area\u0027s content host\nwas shrinking to its content, so text wrapped past the bottom border and drew\nover the dialog. It fills the box and scrolls, which is the behavior the\nmultiline field was meant to have.\n\nIn DIP Imports, new projects ask for Outlook access in the setup wizard and\nagain on Finish, and the mail cutoff starts when the project is saved. Before\nthis, the cutoff started on your first manual Check Mail, so a result email\nthat arrived in the meantime fell before the cutoff and was skipped. A\nproject that has not processed any mail also pulls its cutoff back to the\noldest in-flight upload, so an earlier result still applies without replaying\nolder history.\r\n"
 }
