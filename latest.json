@@ -1,9 +1,9 @@
 {
-    "version":  "0.4.6",
-    "fileName":  "UCSD-OnBase-Admin-Tools-v0.4.6-win-x64.zip",
-    "url":  "https://github.com/rjboudreau/UCSD-OnBase-Admin-Tools-Updates/releases/download/v0.4.6/UCSD-OnBase-Admin-Tools-v0.4.6-win-x64.zip",
-    "sizeBytes":  91050339,
-    "sha256":  "C6D5B7C2564636AD44AB8B90AFFAE37662070879C96271BDF414576BCE8D52B7",
-    "releasedUtc":  "2026-12-09T21:18:20.1865968Z",
-    "notes":  "# Version 0.4.6\n\nUpdates that reached \"Download verified.\" and then froze now finish. The\ndownload itself was fine; the restart was not. When a DIP project had\nauto-import turned on, closing to install opened the \"auto-import stays on\"\nconfirmation behind the progress window, so the shutdown waited on a dialog\nnobody could see. The freshly downloaded copy then gave up trying to replace\nan app that never closed, and the old window sat at 100 percent.\n\nThe restart now skips that confirmation - the project settings are already\nsaved and the app comes right back - and the progress window no longer blocks\nits own close. If an older copy is still stuck, the new updater closes it\nafter a short wait and retries a locked executable instead of failing on the\nfirst attempt. If the install really cannot finish, it reopens the previous\nversion and says what happened in the status line, rather than leaving an\nempty desktop.\n\nIf you are stuck at 100 percent right now, that takes one manual step: end\nUCSDOnBaseAdminTools.exe from Task Manager, then start the app again.\n"
+    "version":  "0.4.7",
+    "fileName":  "UCSD-OnBase-Admin-Tools-v0.4.7-win-x64.zip",
+    "url":  "https://github.com/rjboudreau/UCSD-OnBase-Admin-Tools-Updates/releases/download/v0.4.7/UCSD-OnBase-Admin-Tools-v0.4.7-win-x64.zip",
+    "sizeBytes":  91050248,
+    "sha256":  "0A0E3B7650D383D1B05C4A5B8B555988DEB10E37AC7B6E5D79F0FA00FFD9FBC1",
+    "releasedUtc":  "2026-12-10T00:57:17.7713478Z",
+    "notes":  "# Version 0.4.7\n\nClosing the window could leave the app looking frozen. With a DIP project\nimporting, clicking X asked \"auto-import stays on\" as usual, but that\nconfirmation was created from inside the window\u0027s own close handling. It\ncould open behind the main window - which is disabled while the prompt is up\nand has no taskbar button of its own - so the app sat there with nothing to\nclick.\n\nThe prompt now opens after the close request finishes, comes to the front\nwhen it appears, and the close no longer builds a dashboard in the\nbackground. If the prompt cannot be shown, the app closes instead of\ntrapping you. Windows logoff and shutdown skip the prompt, and every close\nwrites a timing line to app.log so a future freeze can be diagnosed.\n"
 }
